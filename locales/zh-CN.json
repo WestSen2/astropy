@@ -1,0 +1,16 @@
+{
+  "displayName": "Astropy 天文工具",
+  "shortDescription": "使用 Astropy 构建可复现的天文学工作流",
+  "longDescription": "使用 Astropy 分析本地 FITS 数据，并处理坐标、单位、时间系统、世界坐标系统、表格和宇宙学计算。可选网络查询必须明确启用，并核验科学假设和单位。",
+  "developerName": "K-Dense Inc.；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "使用 Astropy 分析这个本地 FITS 文件，并核验单位、坐标和 WCS 处理。",
+    "构建一个 Astropy 坐标与时间转换工作流，明确说明坐标框架和时间尺度假设。"
+  ],
+  "skillOverrides": {
+    "astropy": {
+      "displayName": "Astropy 天文工具",
+      "description": "使用 Astropy 构建可复现的天文学工作流"
+    }
+  }
+}

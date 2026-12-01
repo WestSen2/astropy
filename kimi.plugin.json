@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "astropy",
+  "version": "0.1.0",
+  "description": "Work with FITS data, celestial coordinates, physical units, time systems, WCS, tables, and cosmology using Astropy.",
+  "keywords": [
+    "Astropy",
+    "astronomy",
+    "FITS",
+    "coordinates",
+    "cosmology"
+  ],
+  "author": "K-Dense Inc.; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Astropy Astronomy Tools",
+    "shortDescription": "Build reproducible astronomy workflows with Astropy",
+    "longDescription": "Use Astropy for local FITS analysis, coordinates, units, time systems, world coordinate systems, tables, and cosmology. Keep optional network lookups explicit and verify scientific assumptions and units.",
+    "developerName": "K-Dense Inc.; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/astropy",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Analyze this local FITS file with Astropy and verify its units, coordinates, and WCS handling.",
+      "Build an Astropy coordinate and time conversion workflow with explicit frame and scale assumptions."
+    ],
+    "skillOverrides": {
+      "astropy": {
+        "displayName": "Astropy Astronomy Tools",
+        "description": "Build reproducible astronomy workflows with Astropy"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
